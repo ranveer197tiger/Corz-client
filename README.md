@@ -1,12 +1,17 @@
 # Corz Client
 
-Download the Corz Client Fabric mod from the **packages** folder.
+**Download:** [CorzClient.jar](https://raw.githubusercontent.com/ranveer197tiger/Corz-client/main/packages/CorzClient.jar)
 
-## Download
-Open [packages](./packages) and download the JAR file. On Minecraft Java, place it in your `mods` folder.
+The JAR is also stored in [packages](./packages).
 
 ## Compatibility
-Check the mod's Minecraft and Fabric Loader versions before installing. This repository currently distributes the provided build; compatibility has not been independently verified.
+
+- Minecraft Java: **1.21.11**
+- Mod loader: **Fabric**
+- Fabric Loader used for this build: **0.19.5**
+
+Install by placing `CorzClient.jar` in your Minecraft `mods` folder alongside the required Fabric Loader and any dependencies the mod needs.
 
 ## Safety
-Only download and run mods you trust. Scan files with your security software before use.
+
+Only install mods you trust. Review the source and scan downloaded files before running them.
